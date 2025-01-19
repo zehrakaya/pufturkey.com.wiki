@@ -1,5 +1,4 @@
-Welcome to the pufturkey.com wiki!
-Juul2 [Saltica puff Juul pod Heets satın al](https://pufturkey.com) puff fiyatları, Puff Bar, Iqos fiyatları Juul uyumlu gem pod satın al Türkiye çapında kargo ile evinize teslim edelim. 
+Juul2 [Heets purple satın al](https://esigaratr0.com/urun/heets-purple/) puff fiyatları, Puff Bar, Iqos fiyatları Juul uyumlu gem pod satın al Türkiye çapında kargo ile evinize teslim edelim. 
 Juul'un elektronik sigara dünyasında büyük bir sıçrama yaptığını söylemek için buradayız.
 
 Bunu biliyoruz çünkü son zamanlarda ürünlerine çok fazla ilgi görüyoruz ve kararınızı vermeden önce ihtiyacınız olan tüm bilgilere sahip olduğunuzdan emin olmak istiyoruz.
